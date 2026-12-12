@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secret keys and passwords (never upload)
+.env
+.env.*
+
+# Tool leftovers
+.ruff_cache/
+.pytest_cache/
+
+# Mac system file
+.DS_Store
